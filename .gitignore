@@ -1,0 +1,6 @@
+.env
+*.log
+trades.csv
+arb_bot.log
+__pycache__/
+*.pyc
